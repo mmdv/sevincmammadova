@@ -1,0 +1,51 @@
+{
+  "siteUrl": "https://sevincmammadova.com",
+  "name": "Sevinj Mammadova",
+  "alternateNames": ["Sevinc Mammadova", "Sevinc Məmmədova", "Dr. Entropy"],
+  "firstName": "Sevinj",
+  "penName": "Dr. Entropy",
+  "role": "Medical doctor & writer",
+  "jobTitle": "Medical doctor and writer",
+  "locale": "en_US",
+  "themeColor": "#141c3a",
+  "description": "Sevinj Mammadova is a medical doctor (University of Latvia, 2025) who writes as Dr. Entropy about health, society and current affairs.",
+  "keywords": ["Sevinj Mammadova", "Sevinc Mammadova", "Dr. Entropy", "medical doctor", "writer", "health", "society", "current affairs", "Azerbaijan"],
+  "languages": [
+    { "code": "az", "name": "Azerbaijani" },
+    { "code": "tr", "name": "Turkish" },
+    { "code": "en", "name": "English" },
+    { "code": "de", "name": "German" }
+  ],
+  "knowsAbout": ["Medicine", "General surgery", "Internal medicine", "Geriatric medicine", "Women's health", "Menstrual health", "First aid", "Society", "Current affairs", "Essay writing"],
+  "education": {
+    "field": "Medicine",
+    "country": "Latvia",
+    "countryCode": "LV",
+    "year": 2025,
+    "university": "University of Latvia",
+    "universityUrl": "https://www.lu.lv/en/"
+  },
+  "heroHtml": "<strong>Hi, I’m Sevinj.</strong> A doctor by training and a <strong>writer</strong> by habit — I write about <em>health</em> and about <em>society</em>: current affairs, the issues everyone is talking about.",
+  "aboutLead": "I graduated in Medicine from the University of Latvia in 2025, and I write.",
+  "about": [
+    "Under the name Dr. Entropy I write about two things: health, in short and practical pieces, many of them on women’s health; and society and current affairs, the issues of the day, from teachers and fathers to national identity and the news that shakes us.",
+    "The earliest pieces here date from 2015. This site keeps them together with my newer writing."
+  ],
+  "facts": [
+    { "label": "Education", "value": "Medicine — University of Latvia, 2025" },
+    { "label": "Writes as", "value": "Dr. Entropy" },
+    { "label": "Writes about", "value": "Health · Society & current affairs" },
+    { "label": "Writes in", "value": "Azerbaijani · Turkish" },
+    { "label": "Speaks", "value": "Azerbaijani · Turkish · English · German" }
+  ],
+  "portrait": "assets/img/portrait.jpg",
+  "avatar": "assets/img/avatar.jpg",
+  "portraitAlt": "Sevinj Mammadova holding her University of Latvia diploma thesis, Riga 2025",
+  "featured": ["nermin", "sizanaqlarin-yaranma-sebebleri", "atan-kimi-ol", "menstruasiyadan-once-nece-qidalanmaliyiq"],
+  "social": [
+    { "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/sevinc__mmmdv/" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/sevinjmammadova/" },
+    { "label": "TikTok", "icon": "tiktok", "url": "https://www.tiktok.com/@dr_entropy" },
+    { "label": "Email", "icon": "mail", "url": "mailto:sevinjmammadova18@gmail.com" }
+  ]
+}

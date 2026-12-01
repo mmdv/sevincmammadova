@@ -1,0 +1,16 @@
+ErrorDocument 404 /404.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^blogs/bir-kahvenin-kirk-yil-hatri-var/?$ /articles/bir-kahvenin-kirk-yil-hatri-var/ [R=301,L]
+RewriteRule ^blogs/menstruasiyadan-evvel-nece-tedbir-gorulmelidir/?$ /articles/menstruasiyadan-evvel-nece-tedbir-gorulmelidir/ [R=301,L]
+RewriteRule ^blogs/menstruasiyadan-once-nece-qidalanmaliyiq/?$ /articles/menstruasiyadan-once-nece-qidalanmaliyiq/ [R=301,L]
+RewriteRule ^blogs/menstruasiyani-gecikdiren-dermanlar-ve-tebii-yollar/?$ /articles/menstruasiyani-gecikdiren-dermanlar-ve-tebii-yollar/ [R=301,L]
+RewriteRule ^blogs/nermin/?$ /articles/nermin/ [R=301,L]
+RewriteRule ^blogs/sizanaqlarin-yaranma-sebebleri/?$ /articles/sizanaqlarin-yaranma-sebebleri/ [R=301,L]
+RewriteRule ^blogs/men-sehid-ovladi-olsaydim-tupurerdim-uzunuze/?$ /articles/men-sehid-ovladi-olsaydim-tupurerdim-uzunuze/ [R=301,L]
+RewriteRule ^blogs/atan-kimi-ol/?$ /articles/atan-kimi-ol/ [R=301,L]
+RewriteRule ^blogs/milli-menlik-suuru/?$ /articles/milli-menlik-suuru/ [R=301,L]
+RewriteRule ^blogs/muellimlik-bir-peygember-pesesidir/?$ /articles/muellimlik-bir-peygember-pesesidir/ [R=301,L]
+RewriteRule ^blog/health/?$ /articles/?category=Health [R=301,L]
+RewriteRule ^blog/publications/?$ /articles/?category=Society [R=301,L]
+</IfModule>

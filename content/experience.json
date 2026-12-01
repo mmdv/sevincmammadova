@@ -1,0 +1,163 @@
+{
+  "intro": "Seven years of medical school in Riga, clinical placements in surgery and internal medicine, research sprints with hospitals, and a long habit of writing and organising.",
+  "stats": [
+    { "value": "2018–25", "label": "Medicine at the University of Latvia" },
+    { "value": "5", "label": "clinical placements" },
+    { "value": "4", "label": "countries: Latvia, Azerbaijan, Portugal, Poland" }
+  ],
+  "groups": [
+    {
+      "label": "Education",
+      "items": [
+        {
+          "title": "Bachelor’s degree, Medicine",
+          "org": "University of Latvia",
+          "orgType": "CollegeOrUniversity",
+          "url": "https://www.lu.lv/en/",
+          "start": "2018",
+          "end": "2025-06",
+          "location": "Riga, Latvia"
+        },
+        {
+          "title": "High School Diploma",
+          "org": "TDAV Baku Atatürk Lyceum",
+          "orgType": "HighSchool",
+          "start": "2007",
+          "end": "2018",
+          "location": "Baku, Azerbaijan"
+        }
+      ]
+    },
+    {
+      "label": "Clinical",
+      "items": [
+        {
+          "title": "Blended Intensive Programme in Geriatrics (Erasmus+)",
+          "org": "Faculty of Medicine, University of Porto",
+          "type": "Internship",
+          "start": "2025-06",
+          "end": "2025-07",
+          "location": "Porto, Portugal",
+          "description": "An Erasmus+ blended intensive programme in geriatric medicine: 121.5 hours of blended learning.",
+          "tags": ["Geriatric medicine", "Interdisciplinary healthcare"]
+        },
+        {
+          "title": "Surgery Intern Doctor",
+          "org": "Baku Binagadi Medical Center named after A.D. Malikov",
+          "type": "Internship",
+          "start": "2024-07",
+          "end": "2024-08",
+          "location": "Binagadi, Baku, Azerbaijan"
+        },
+        {
+          "title": "Medical Assisting Student",
+          "org": "Baku Health Center Hospital",
+          "type": "Internship",
+          "start": "2022-07",
+          "end": "2022-08",
+          "location": "Baku, Azerbaijan",
+          "description": "Internal medicine from start to finish: patient admission, anamnesis and treatment.",
+          "tags": ["Internal medicine", "Medical assisting"]
+        },
+        {
+          "title": "Surgical Physician Assistant",
+          "org": "Güven Clinic",
+          "type": "Internship",
+          "start": "2021-07",
+          "end": "2021-08",
+          "location": "Baku, Azerbaijan",
+          "description": "Assisted surgeons during operative procedures."
+        },
+        {
+          "title": "Medical Surgical Assisting Student",
+          "org": "Baku Binagadi Medical Center named after A.D. Malikov",
+          "type": "Internship",
+          "start": "2021-07",
+          "end": "2021-08",
+          "location": "Binagadi, Baku, Azerbaijan",
+          "description": "Took part in umbilical and inguinal hernia repairs, gallbladder removals and ovarian cyst surgeries: preparing operations, supporting during procedures and helping with post-operative care.",
+          "tags": ["General surgery"]
+        }
+      ]
+    },
+    {
+      "label": "Research & projects",
+      "items": [
+        {
+          "title": "FORTHEM short-term mobility",
+          "org": "FORTHEM Alliance",
+          "type": "Internship",
+          "start": "2023-06",
+          "location": "Opole, Poland",
+          "description": "Interdisciplinary approach to treating frailty syndrome in seniors."
+        },
+        {
+          "title": "Researcher",
+          "org": "Demola Latvia",
+          "type": "Internship",
+          "start": "2021-09",
+          "end": "2022-01",
+          "location": "Riga, Latvia",
+          "description": "Children’s Clinical University Hospital (MikroTik challenge): “Improve mobility at the Children’s Hospital”. A 12-week multidisciplinary design sprint."
+        },
+        {
+          "title": "Future Analyst & Co-creator",
+          "org": "Demola Global",
+          "type": "Internship",
+          "start": "2021-01",
+          "end": "2021-04",
+          "location": "Riga, Latvia",
+          "description": "Co-creator with VASTUU Group on the project “Patient-Driven Hospitals”."
+        },
+        {
+          "title": "Scientist & Co-creator",
+          "org": "Demola Latvia",
+          "type": "Internship",
+          "start": "2020-10",
+          "end": "2021-01",
+          "location": "Riga, Latvia",
+          "description": "Research with the Efectio team on what drives business health."
+        }
+      ]
+    },
+    {
+      "label": "Writing & community",
+      "items": [
+        {
+          "title": "First Aid Instructor",
+          "org": "TDAV Baku Atatürk Lyceum",
+          "type": "Freelance",
+          "start": "2019-12",
+          "location": "Baku, Azerbaijan",
+          "description": "In my first university year, I taught three days of first aid and CPR lessons at my former school, reaching around 400 students."
+        },
+        {
+          "title": "Screenwriter & Organiser",
+          "org": "Riga Classical Gymnasium",
+          "type": "Freelance",
+          "start": "2019-10",
+          "end": "2019-11",
+          "location": "Riga, Latvia",
+          "description": "My own initiative: I led a group of four students in a two-hour formal event introducing the Azerbaijani poet Imadaddin Nasimi to Latvian students, attended by heads of the Turkish and Azerbaijani embassies."
+        },
+        {
+          "title": "Organiser, “Letter to the Soldiers”",
+          "org": "Self-employed",
+          "start": "2018-02",
+          "location": "Baku, Azerbaijan",
+          "description": "A letter I wrote to the Afrin soldiers led to a meeting with Binali Yıldırım, then Prime Minister of Turkey, together with the friends who helped with the project."
+        },
+        {
+          "title": "Research Writer Fellow",
+          "org": "Turkish Embassy in the Republic of Azerbaijan",
+          "type": "Self-employed",
+          "start": "2017-12",
+          "end": "2018-02",
+          "location": "Baku, Azerbaijan",
+          "description": "Wrote “Hundred Years of Loyalty”, published in the Turkish History and Culture magazine in February 2018 in association with Turkish Ambassador Erkan Özoral.",
+          "tags": ["Published"]
+        }
+      ]
+    }
+  ]
+}
